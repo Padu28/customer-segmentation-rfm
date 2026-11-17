@@ -9,7 +9,7 @@ description = "Customer segmentation with RFM analysis, churn risk and an intera
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Daniel Isidro" }]
+authors = [{ name = "Padmashree Shah", email = "Padmashreeshah@gmail.com" }]
 keywords = ["rfm", "customer segmentation", "churn", "clv", "marketing analytics", "power bi", "dashboard"]
 classifiers = [
   "Programming Language :: Python :: 3",
@@ -21,14 +21,14 @@ dependencies = ["pandas>=1.5", "numpy>=1.23"]
 
 [project.optional-dependencies]
 notebook = ["matplotlib>=3.6", "jupyter"]
-dev = ["pytest>=7", "ruff>=0.4"]
+dev = ["pytest>=7", "ruff==0.16.9"]
 
 [project.scripts]
 rfm-compass = "rfmcompass.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR-USERNAME/customer-segmentation-rfm"
-Dashboard = "https://YOUR-USERNAME.github.io/customer-segmentation-rfm/"
+Homepage = "https://github.com/Padu28/customer-segmentation-rfm"
+Dashboard = "https://Padu28.github.io/customer-segmentation-rfm/"
 
 [tool.setuptools.packages.find]
 where = ["src"]

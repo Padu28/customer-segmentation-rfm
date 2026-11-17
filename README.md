@@ -6,13 +6,13 @@
 
 ### Customer segmentation with RFM analysis that tells sales teams who to call next, what they're worth and what to say
 
-[![CI](https://github.com/YOUR-USERNAME/customer-segmentation-rfm/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USERNAME/customer-segmentation-rfm/actions/workflows/ci.yml)
-[![Dashboard](https://img.shields.io/badge/live%20dashboard-GitHub%20Pages-0E7C66)](https://YOUR-USERNAME.github.io/customer-segmentation-rfm/)
+[![CI](https://github.com/Padu28/customer-segmentation-rfm/actions/workflows/ci.yml/badge.svg)](https://github.com/Padu28/customer-segmentation-rfm/actions/workflows/ci.yml)
+[![Dashboard](https://img.shields.io/badge/live%20dashboard-GitHub%20Pages-0E7C66)](https://Padu28.github.io/customer-segmentation-rfm/)
 ![Python](https://img.shields.io/badge/python-3.9%2B-17212B)
 ![Power BI](https://img.shields.io/badge/Power%20BI-ready-E0A526)
 [![License: MIT](https://img.shields.io/badge/license-MIT-7C8091)](LICENSE)
 
-**[Open the live dashboard](https://YOUR-USERNAME.github.io/customer-segmentation-rfm/)** &nbsp;|&nbsp; [Methodology](docs/methodology.md) &nbsp;|&nbsp; [Notebook](notebooks/customer_segmentation.ipynb) &nbsp;|&nbsp; [Power BI guide](powerbi/README.md)
+**[Open the live dashboard](https://Padu28.github.io/customer-segmentation-rfm/)** &nbsp;|&nbsp; [Methodology](docs/methodology.md) &nbsp;|&nbsp; [Notebook](notebooks/customer_segmentation.ipynb) &nbsp;|&nbsp; [Power BI guide](powerbi/README.md)
 
 <img src="docs/images/hero.gif" width="900" alt="The dashboard loading: the segment map fills in square by square while the headline figures count up">
 
@@ -38,7 +38,7 @@
 
 ## Why this project
 
-While working at a company that sells to thousands of customers across 18 Asian markets, I wanted to give each country's sales manager a tool that answers one question every morning: **which customers should I contact next to grow sales and keep customers from leaving?**
+Picture a company that sells to thousands of customers across 18 Asian markets. Each country's sales manager needs a tool that answers one question every morning: **which customers should I contact next to grow sales and keep customers from leaving?**
 
 **RFM** (recency, frequency, monetary) analysis scores every customer on how recently they bought, how often, and how much they spent, then groups them into segments with a clear action for each. Version 1 of this project did that in a Colab notebook and a Power BI report.
 
@@ -182,7 +182,7 @@ You need Python 3.9 or newer. The only libraries the pipeline uses are pandas an
 
 ### Windows with VS Code
 
-1. Download the code: `git clone https://github.com/YOUR-USERNAME/customer-segmentation-rfm.git`, or use *Code > Download ZIP* on GitHub and unzip it.
+1. Download the code: `git clone https://github.com/Padu28/customer-segmentation-rfm.git`, or use *Code > Download ZIP* on GitHub and unzip it.
 2. Open the project folder in VS Code (*File > Open Folder*), then open a terminal (*Terminal > New Terminal*).
 3. Create and activate a virtual environment, and install:
    ```powershell
@@ -204,7 +204,7 @@ You need Python 3.9 or newer. The only libraries the pipeline uses are pandas an
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/customer-segmentation-rfm.git
+git clone https://github.com/Padu28/customer-segmentation-rfm.git
 cd customer-segmentation-rfm
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev,notebook]"
@@ -353,7 +353,7 @@ ruff check src tests scripts
 pytest
 ```
 
-GitHub Actions runs linting, tests on Python 3.9, 3.11 and 3.12, and a pipeline smoke test on every push. A second workflow rebuilds the dashboard data and deploys `dashboard/` to GitHub Pages.
+GitHub Actions runs linting, tests on Python 3.10, 3.12 and 3.13, and a pipeline smoke test on every push. A second workflow rebuilds the dashboard data and deploys `dashboard/` to GitHub Pages.
 
 **To turn on the live dashboard:** in your repository go to *Settings > Pages* and set *Source* to *GitHub Actions*. The next push to `main` publishes it.
 
@@ -375,6 +375,8 @@ Contributions welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## About
 
-Created by [Daniel Isidro](https://www.linkedin.com/in/daniel-isidro/). Released under the [MIT License](LICENSE).
+Built by **Padmashree Shah** ([GitHub @Padu28](https://github.com/Padu28) · [Padmashreeshah@gmail.com](mailto:Padmashreeshah@gmail.com)). Released under the [MIT License](LICENSE).
+
+Version 2 builds on the original RFM segmentation project by [Daniel Isidro](https://github.com/daniel-isidro/customer_segmentation), which provided the segment map, the dataset schema and the first Power BI report.
 
 The sample data in this repository is synthetic. Country codes reflect the original project's markets; ids, revenue and dates are generated.
