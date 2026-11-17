@@ -1,0 +1,64 @@
+// RFM Compass: DAX measures for Power BI
+// Table name assumed: rfm_customers (import data/processed/rfm_customers.csv)
+// Create each measure with Modeling > New measure, or paste into Tabular Editor.
+
+Customers = DISTINCTCOUNT ( rfm_customers[customer_key] )
+
+Revenue = SUM ( rfm_customers[monetary] )
+
+Revenue Share =
+DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALL ( rfm_customers[segment] ) ) )
+
+Customer Share =
+DIVIDE ( [Customers], CALCULATE ( [Customers], ALL ( rfm_customers[segment] ) ) )
+
+Value At Risk = SUM ( rfm_customers[value_at_risk] )
+
+Value At Risk % = DIVIDE ( [Value At Risk], [Revenue] )
+
+Expected Revenue 12m = SUM ( rfm_customers[clv_12m] )
+
+Avg Churn Risk = AVERAGE ( rfm_customers[churn_risk] )
+
+Avg Recency (days) = AVERAGE ( rfm_customers[recency] )
+
+Avg Orders = AVERAGE ( rfm_customers[frequency] )
+
+Healthy Share =
+DIVIDE (
+    CALCULATE ( [Customers], rfm_customers[segment] IN { "champions", "loyal customers" } ),
+    [Customers]
+)
+
+Customers Slipping =
+CALCULATE (
+    [Customers],
+    rfm_customers[segment] IN { "need attention", "about to sleep", "at risk", "can't lose" }
+)
+
+Moved Segment =
+CALCULATE (
+    [Customers],
+    FILTER ( rfm_customers, rfm_customers[segment] <> rfm_customers[previous_segment]
+        && rfm_customers[previous_segment] <> "new" )
+)
+
+// Win-back what-if: create a What-if parameter "Win Back Rate" (0 to 1, step 0.01)
+// and "Cost Per Contact" (0 to 500, step 10), then:
+Recovered Revenue =
+CALCULATE (
+    [Revenue],
+    rfm_customers[segment] IN { "need attention", "about to sleep", "at risk", "can't lose" }
+) * SELECTEDVALUE ( 'Win Back Rate'[Win Back Rate], 0.2 )
+
+Campaign Cost =
+[Customers Slipping] * SELECTEDVALUE ( 'Cost Per Contact'[Cost Per Contact], 60 )
+
+Net Win Back = [Recovered Revenue] - [Campaign Cost]
+
+// Calculated column for sorting segments in visuals (Modeling > New column):
+// Segment Order =
+// SWITCH ( rfm_customers[segment],
+//     "champions", 1, "loyal customers", 2, "potential loyalists", 3, "recent customers", 4,
+//     "promising", 5, "need attention", 6, "about to sleep", 7, "at risk", 8,
+//     "can't lose", 9, "hibernating", 10, "lost", 11 )

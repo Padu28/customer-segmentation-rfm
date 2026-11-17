@@ -1,0 +1,34 @@
+{
+  "name": "RFM Compass",
+  "dataColors": [
+    "#0E7C66", "#2A9D8F", "#5FB49C", "#8CC7A1", "#B5D99C", "#E9C46A",
+    "#F4A261", "#E76F51", "#C8553D", "#A3A7B5", "#7C8091"
+  ],
+  "background": "#EEF2F0",
+  "foreground": "#17212B",
+  "tableAccent": "#0E7C66",
+  "good": "#0E7C66",
+  "neutral": "#E0A526",
+  "bad": "#C8553D",
+  "maximum": "#0E7C66",
+  "center": "#E9C46A",
+  "minimum": "#C8553D",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#17212B" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#17212B" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4A5866" },
+    "callout": { "fontFace": "Segoe UI Bold", "fontSize": 28, "color": "#17212B" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": false }],
+        "visualHeader": [{ "show": true }]
+      }
+    },
+    "page": {
+      "*": { "background": [{ "color": { "solid": { "color": "#EEF2F0" } }, "transparency": 0 }] }
+    }
+  }
+}

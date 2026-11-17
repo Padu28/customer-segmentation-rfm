@@ -1,0 +1,101 @@
+source,target,customers,revenue
+about to sleep,about to sleep,6,9876.78
+about to sleep,at risk,12,54262.770000000004
+about to sleep,champions,11,227830.88
+about to sleep,hibernating,80,176814.69
+about to sleep,lost,118,109251.71
+about to sleep,loyal customers,6,109229.69
+about to sleep,need attention,16,88240.97
+about to sleep,potential loyalists,11,48441.69
+at risk,about to sleep,4,7765.0
+at risk,at risk,63,556666.15
+at risk,champions,7,154464.38
+at risk,hibernating,46,125348.32999999999
+at risk,inactive,74,0.0
+at risk,lost,29,32808.43
+at risk,loyal customers,26,333059.07
+at risk,need attention,32,195411.26
+at risk,potential loyalists,28,166075.21
+at risk,recent customers,1,2216.91
+can't lose,at risk,10,183085.63
+can't lose,can't lose,2,114759.82
+can't lose,champions,2,94159.73
+can't lose,hibernating,2,8233.86
+can't lose,inactive,1,0.0
+can't lose,loyal customers,2,191572.59
+champions,at risk,11,166943.84
+champions,can't lose,5,367386.35
+champions,champions,199,68035636.34
+champions,hibernating,1,6435.28
+champions,loyal customers,158,15498360.95
+champions,need attention,3,25884.989999999998
+champions,potential loyalists,2,12807.3
+hibernating,about to sleep,5,18682.77
+hibernating,at risk,13,80503.02
+hibernating,champions,1,11596.91
+hibernating,hibernating,102,232765.79
+hibernating,inactive,132,0.0
+hibernating,lost,70,73636.37
+hibernating,loyal customers,4,58699.020000000004
+hibernating,need attention,12,65730.21
+hibernating,potential loyalists,18,77154.85
+hibernating,promising,1,899.71
+lost,about to sleep,25,37225.229999999996
+lost,at risk,2,13520.19
+lost,hibernating,17,33120.97
+lost,inactive,209,0.0
+lost,lost,195,167655.56
+lost,need attention,6,30390.43
+lost,potential loyalists,10,33538.979999999996
+lost,promising,4,5494.509999999999
+lost,recent customers,1,1066.32
+loyal customers,about to sleep,1,2206.92
+loyal customers,at risk,65,1226215.3499999999
+loyal customers,can't lose,12,1618806.25
+loyal customers,champions,161,26073739.14
+loyal customers,hibernating,3,6619.2300000000005
+loyal customers,loyal customers,228,15831864.690000001
+loyal customers,need attention,8,45993.899999999994
+loyal customers,potential loyalists,5,26258.69
+need attention,about to sleep,1,1896.53
+need attention,at risk,39,252960.46
+need attention,champions,8,148651.91
+need attention,hibernating,32,92447.12999999999
+need attention,lost,4,5453.9
+need attention,loyal customers,26,380612.51
+need attention,need attention,13,75404.37999999999
+need attention,potential loyalists,16,99289.55
+new,about to sleep,202,356605.01
+new,at risk,20,185980.75
+new,champions,49,1103503.84
+new,hibernating,65,155470.21
+new,lost,139,145761.4
+new,loyal customers,83,1490700.03
+new,need attention,60,337235.28
+new,potential loyalists,250,1249287.52
+new,promising,61,69283.14
+new,recent customers,51,55275.19
+potential loyalists,about to sleep,7,11418.86
+potential loyalists,at risk,65,500135.1
+potential loyalists,champions,31,2739819.74
+potential loyalists,hibernating,72,193031.99
+potential loyalists,lost,19,21292.670000000002
+potential loyalists,loyal customers,87,2230343.58
+potential loyalists,need attention,42,258948.75
+potential loyalists,potential loyalists,38,213520.6
+promising,about to sleep,7,10713.86
+promising,at risk,2,11899.720000000001
+promising,champions,3,40807.25
+promising,hibernating,9,14064.78
+promising,lost,28,29106.91
+promising,loyal customers,4,45926.96
+promising,potential loyalists,12,45796.41
+recent customers,about to sleep,1,2314.76
+recent customers,at risk,3,21495.3
+recent customers,champions,2,32844.7
+recent customers,hibernating,5,10773.08
+recent customers,inactive,1,0.0
+recent customers,lost,21,16737.97
+recent customers,loyal customers,1,15251.61
+recent customers,need attention,3,24465.23
+recent customers,potential loyalists,9,36091.74

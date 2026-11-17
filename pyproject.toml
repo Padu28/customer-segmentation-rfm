@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rfm-compass"
+version = "2.0.0"
+description = "Customer segmentation with RFM analysis, churn risk and an interactive call-list dashboard."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Daniel Isidro" }]
+keywords = ["rfm", "customer segmentation", "churn", "clv", "marketing analytics", "power bi", "dashboard"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Intended Audience :: Science/Research",
+]
+dependencies = ["pandas>=1.5", "numpy>=1.23"]
+
+[project.optional-dependencies]
+notebook = ["matplotlib>=3.6", "jupyter"]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+rfm-compass = "rfmcompass.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/YOUR-USERNAME/customer-segmentation-rfm"
+Dashboard = "https://YOUR-USERNAME.github.io/customer-segmentation-rfm/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
