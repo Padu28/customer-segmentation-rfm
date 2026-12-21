@@ -5,7 +5,7 @@ Thanks for taking the time to improve RFM Compass.
 ## Set up
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/customer-segmentation-rfm.git
+git clone https://github.com/Padu28/customer-segmentation-rfm.git
 cd customer-segmentation-rfm
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[dev,notebook]"
